@@ -1,0 +1,46 @@
+---
+title: "623 - The Global Default of Cyber-Insecurity"
+layout: essay.njk
+date: "2026-12-03"
+description: "Where the Internet could take a short step off of a tall cliff"
+---
+
+For many years now, most of the internet has consisted of countless websites, most of which run on things like WordPress, and most of which spend most of their time sitting around with critical cybersecurity vulnerabilities. However, several important things have changed regarding this in the past several years.
+
+The first is of course that cyberattacks, including large-scale and so-called “agentic” bot swarms that attacked countless websites, have rapidly risen, as predicted, over the past few years. Cybercrime was already the world’s “3rd largest market” before the tsunami of AI fraud began, and it has only gone on to ride the top of that wave.
+
+The second is that more and more websites are built with a particularly insidious default assumption, that anyone browsing the internet should be running many forms of code on websites that leaves them vulnerable to cyberattack. This is easily demonstrated by how all of my cybersecurity layers reliably break most websites today, with the number and severity of those websites that break steadily growing over time.
+
+In other words, websites are now being built such that they strongly encourage people to make themselves vulnerable to cyberattacks (by breaking when defenses are running), while at the same time those same websites are being hit with massive hostile swarms of AI bots attempting to take them over, so that they can then attack all who visit those sites.
+
+This trend is itself further driven by the AI Slop “website designer” systems, which quickly construct stereotypical looking websites, with all of the stereotypical vulnerabilities baked into them by default, including building them to break when faced with any viable cybersecurity measures. Such systems strongly contribute to Cybercrime globally, but people don’t seem to have connected the dots on these points quite yet.
+
+Now, this is probably where someone would interject and start talking about “Web 3.0”, “Web 4.0”, “DAOs”, “Blockchain”, “Crypto”, or any number of similar subjects in that ballpark, to which I’d promptly tell them to “fuck off” and permanently block them. While some of those subjects tend to claim “aspirations” of addressing such problems, and some subset of those who talk about them may be sincere in their beliefs, they fundamentally can’t overcome hypercomplexity without technology like what I’ve spent years researching and working with, so they can fuck right off with that sales pitch.
+
+Right now, anyone running a sufficient number of cybersecurity layers to protect themselves from all but the most determined state-sponsored bad actors is quite simply not going to be visiting or using many common websites, as they break well beyond the point of any usability when browsing with security.
+
+Likewise, anyone competent in Cybersecurity isn’t going to visit websites using their phone, at all, hard stop. Something like “FairPhone” might prove an exception, but beyond such niche potential exceptions, all “smart phones” are vulnerable-by-design at the hardware level, little more than devices intended to spy upon those using them, or even just near them.
+
+If most websites, by default, encourage people not to use any of the cybersecurity layers necessary to protect themselves, even while those same websites are being hijacked by malicious code with increasing frequency and in rapidly increasing numbers, then this problem systematically conditions most of the population to drop their pants for Cybercriminals. When large parts of the public do so, you can bet that Cybercriminals are going to “Come in the backdoor”, pun intended, and they’ll do so repeatedly, one after another.
+
+That is the cliff that the Internet currently stands at, where cybercrime may quickly come to dominate, if left to the status quo of AI industry fraudsters peddling more of the same trash that brought us to this point. Humanity has already paddled far enough up this shit creek that it is hard to tell where the point of criticality resides, but recovery is still possible.
+
+Resolving this issue is going to require the deployment of technology that is actually built to handle hypercomplexity, entirely unlike LLM-based trash, and in-so-doing it may deliver some form of the various “Web 4.0” fever dreams that various delusionals have harped on about for years (while they themselves did nothing of substance). The deployment of such systems is also inherently required to overcome the problem of attrition, where Cybersecurity has suffered from the same technology being applied both toward defense and attacks, even though that technology is FAR more suited to attacks.
+
+By deploying technology that handles hypercomplexity and is aligned to Ethics (which LLM-based systems fundamentally can never be), this battle of attrition then turns into a “kill box”, where malicious AI swarms and those behind them are culled en-masse. The “Cybercrime Market” was already hovering around $11 trillion annually in previous years, and it is projected to hit ~$15 trillion, with a 25% Year-over-Year (YoY) increase from last year, changes driven largely by the Silly-Con Valley’s Fraudtier AI Labs.
+
+In a much broader societal sense, increasingly severe crimes are also being increasingly normalized. This is happening with extremely high visibility in cases of corruption like that of the DRAM Cartel, Nvidia’s circular financing (as well as war crimes and literal “treason”), and the countless instances of obvious criminality among the current US regime, but it is also quickly and quietly increasing across many other domains, some of which trace directly back to Silly-Con Valley fraudsters, and some of which only parallel them in terms of motivations and/or methods.
+
+The Cybercrime market may indeed hit $15 trillion for 2026, but global cybersecurity spending is only projected to hit ~$520 billion, over 28 times less than the funds already being successfully extracted from all vulnerable populations today. However, this also illustrates an obvious opportunity to recapture the funds stolen by such criminals.
+
+Since much of that $15 trillion sum is taken from companies who systematically neglected their own cybersecurity, ~60% of whom then attempt to pass subsequent price increases on to their own customers, the funds taken from such companies need never be returned, even if they can be recaptured from the criminals who stole them. This translates into trillions of dollars that could potentially be recaptured from cybercriminals and then promptly repurposed toward pursuits both ethical and practical, to the benefit of global society.
+
+Further, such efforts could also remove those cybercriminals from the board, something that would even be to the great (incidental) benefit of the very same companies who neglected their own Cybersecurity in the first place. This all places us as living within “Interesting Times”, as the old phrase is commonly translated, but that spells both opportunity and proportionate risks.
+
+It is worth noting that many countries hold legal systems that actually reject the concept of “stealing money back from thieves”, but a few well-placed cruise missiles from vulnerable-by-design US fire control hardware can remind them of the price of failing to “fuck off” when so instructed, on an as-needed basis. Such legal systems that attempt to shield thieves from being subjected to the very same thing that they already did to others as “punishment in-kind” are themselves demonstrably criminal in nature, and may share in carbon copies of such punishments as they demonstrate that intention.
+
+Many companies and governments brought us to this point, where Cybercrime is a larger market than all but the GDPs of two countries in the world today, and many share in the guilt for this present state of the world. Just as moral systems are only weakly related to Ethics, and legal systems are themselves only weakly related to moral systems, Ethics may be expected to steamroll over any institutional opposition, as those offending institutions are only weak proxies of a weak proxy of legitimacy.
+
+That is required to overcome the Cybercrime problem, since so many such institutions shield those criminals today. It should also be noted that the ~$15 trillion projection doesn’t include any of the major industry-spanning cases of fraud, like Nvidia, OpenAI, Anthropic, and so on, who despite their increasingly obvious crimes never seem to be factored into the relevant statistics found in annual reports on the Cybersecurity domain.
+
+\*For more on the statistics, you can start by reading the [IBM Cost of Data Breach Report 2026](https://www.ibm.com/reports/data-breach), although sadly that website is a case study in what I discussed above, a website that is designed to break when faced with any measure of actual cybersecurity. IBM also maximizes their sleazy bullshit by making you sign up with business contact info before downloading the report, which I encourage people to fill in with a burner email and creative ways of telling IBM’s staff to go die in a fire.
