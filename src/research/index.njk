@@ -1,0 +1,61 @@
+---
+title: "Research"
+layout: "base.njk"
+description: "Research papers, preprints, and publications"
+permalink: /research/
+---
+
+<div class="page-header">
+  <h1>Research</h1>
+</div>
+
+{%- set published = [] -%}
+{%- set preprints = [] -%}
+{%- for post in collections.research -%}
+  {%- if post.data.version == "Preprint" -%}
+    {%- set preprints = (preprints.push(post), preprints) -%}
+  {%- else -%}
+    {%- set published = (published.push(post), published) -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- if published | length > 0 %}
+<section class="research-section" aria-labelledby="research-published">
+  <h2 id="research-published">Published</h2>
+  <ul class="papers-list">
+    {%- for post in published %}
+    {%- set venue = post.data.tags | venueOf -%}
+    {%- set source = (post.data.externalUrl | sourceName) if post.data.externalUrl else "" -%}
+    {%- set place = venue or (source if source and source != "ResearchGate" else "") -%}
+    {%- set meta = place or post.data.version -%}
+    <li class="paper-item" id="paper-{{ post.fileSlug }}">
+      <span class="paper-main">
+        <a class="paper-title" href="{{ post.data.externalUrl|default(post.url) }}"{% if post.data.externalUrl %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ post.data.title | default("Untitled") | smartText }}{% if post.data.externalUrl %}<span class="sr-only"> (external, opens in a new tab)</span>{% endif %}</a>
+        {%- if meta %}<span class="paper-meta">{{ meta }}</span>{% endif %}
+      </span>
+      <time class="paper-year" datetime="{{ post.date | isoDateOnly }}">{{ post.date | yearOf }}</time>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if preprints | length > 0 %}
+<section class="research-section" aria-labelledby="research-preprints">
+  <h2 id="research-preprints">Preprints</h2>
+  <ul class="papers-list">
+    {%- for post in preprints %}
+    <li class="paper-item" id="paper-{{ post.fileSlug }}">
+      <span class="paper-main">
+        <a class="paper-title" href="{{ post.data.externalUrl|default(post.url) }}"{% if post.data.externalUrl %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ post.data.title | default("Untitled") | smartText }}{% if post.data.externalUrl %}<span class="sr-only"> (external, opens in a new tab)</span>{% endif %}</a>
+      </span>
+      <time class="paper-year" datetime="{{ post.date | isoDateOnly }}">{{ post.date | yearOf }}</time>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if (published | length == 0) and (preprints | length == 0) %}
+<p>No papers are listed yet.</p>
+{%- endif %}

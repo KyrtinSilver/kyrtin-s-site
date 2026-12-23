@@ -1,0 +1,21 @@
+{
+  "name": "kyrtin-atreides-site",
+  "version": "1.0.0",
+  "description": "Personal site, essays, and research archive for Kyrtin Atreides.",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "serve": "eleventy --serve",
+    "sync": "node sync-substack.js"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  },
+  "dependencies": {
+    "@11ty/eleventy-plugin-rss": "^2.0.4",
+    "markdown-it": "^14.1.0",
+    "turndown": "^7.2.2"
+  }
+}
